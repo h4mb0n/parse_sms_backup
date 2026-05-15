@@ -1,0 +1,42 @@
+# ============================================================
+#  DONNÉES PERSONNELLES — NE JAMAIS COMMITTER
+# ============================================================
+
+# Fichier source (export Android brut)
+sms_backup.xml
+*.xml
+
+# Dossiers générés contenant des SMS/MMS et pièces jointes
+output_weeks/
+attachments/
+conversations/
+conversations_augmented/
+
+# Fichiers de sortie générés
+conversations_final.xml
+transcripts.xml
+index.html
+
+# ============================================================
+#  Environnement Python
+# ============================================================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ============================================================
+#  Outils / IDE
+# ============================================================
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
